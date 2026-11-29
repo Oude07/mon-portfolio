@@ -20,6 +20,7 @@ L'objectif est de faciliter la gestion des places disponibles, de contrôler aut
 ## Matériel utilisé
 
 - Arduino
+- Capteur de distance 
 - Servomoteurs
 - LED rouges et vertes
 - Boutons poussoirs
@@ -34,3 +35,8 @@ L'objectif est de faciliter la gestion des places disponibles, de contrôler aut
 ## Objectif pédagogique
 
 Ce projet permet de mettre en pratique la programmation embarquée, la gestion des entrées et sorties numériques, le contrôle des servomoteurs et l'interaction entre plusieurs composants électroniques.
+
+## Description du projet 
+
+Nous avons utilisé  un capteur de distance pour l'entrer , au lieu d'utiliser un bouton.
+Grâce à ça le parking devient plus automatisé, sans oublier la led verte qui permet de savoir s'il existe encore de la place dans le parking . Et à l’inverse, une led rouge pour montrer qu'il n'y a plus de place disponible. Avec un écrans lcd ou serra afficher toutes informations casernants le nombre de place disponible et autre . Nous avons aussi utiliser deux servo moteur qui nous servent un peut de barrière, ouvrir et fermé les barrières . 
