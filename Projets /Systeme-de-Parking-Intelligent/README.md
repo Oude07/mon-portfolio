@@ -52,3 +52,5 @@ Cas pour un parking complet
 Cas quand le parking est complet et que quelqu'un essaie encore de rentrer, la barrière ne s'ouvre pas et l'accès est refusé. 
 [📷 Voir la photo ](IMG_5901.JPG)
 
+Cas quand le parking est vide et que quelqu'un appuie sur le bouton .
+[📷 Voir la photo ](IMG_5903.JPG)
