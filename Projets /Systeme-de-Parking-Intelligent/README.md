@@ -42,4 +42,4 @@ Nous avons utilisé  un capteur de distance pour l'entrer , au lieu d'utiliser u
 Grâce à ça le parking devient plus automatisé, sans oublier la led verte qui permet de savoir s'il existe encore de la place dans le parking . Et à l’inverse, une led rouge pour montrer qu'il n'y a plus de place disponible. Avec un écrans lcd ou serra afficher toutes informations casernants le nombre de place disponible et autre . Nous avons aussi utilisé  deux servo moteurs qui nous servent un peu de barrière, ouvrir et fermer  les barrières . 
 
 ## Projet final 
-[voir la photo final](projet_final.JPG)
+[voir la photo final](Projets /Systeme-de-Parking-Intelligent/Projet_final.JPG)
